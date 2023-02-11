@@ -10,4 +10,5 @@ To get board into program mode:
 3. Release PB_EN
 
 Confirmed GPIOS (It seems like the Arduino pin numbers are based on GPIO#):
-* GPIO2 - J3.15 on Espressif Dev Kit, Pin24 in diagram above (built-in LED)
+* GPIO2 (Ard.2) - J3.15 on Espressif Dev Kit, Pin24 in diagram above (built-in LED)
+* GPIO23 (Ard.23) - J1.2 on Espresssif Dev Kit
