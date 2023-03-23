@@ -1,7 +1,7 @@
 Welcome to the table_lights wiki!
 
 Website detailing workaround to use RGBW LEDs with FastLED library:
-[https://www.partsnotincluded.com/fastled-rgbw-neopixels-sk6812/](https://www.partsnotincluded.com/fastled-rgbw-neopixels-sk6812/)
+[https://www.partsnotincluded.com/fastled-rgbw-neopixels-sk6812/](https://www.partsnotincluded.com/fastled-rgbw-neopixels-sk6812/) or here as a PDF: [PDF copy](https://github.com/bigsdawg-2k/table_lights/blob/main/datasheets/FastLED%20with%20RGBW%20NeoPixels%20(SK6812)%20-%20Parts%20Not%20Included.pdf)
 
 The following is a copy and paste of the steps (with some paraphrasing) and has been copied as a backup, incase the original site disappears:
 This hack works by exploiting the fact that WS2812B LEDs and SK6812 LEDs have similar data timing. It’s not identical, but it’s close enough to make this work. The trick is to tell FastLED that we’re writing to a WS2812B strip, but insert an extra ‘white’ byte between each RGB group.
